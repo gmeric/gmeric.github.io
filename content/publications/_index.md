@@ -47,13 +47,6 @@ Duncan KR, Lewin G, <u>Méric G</u>, Parkinson JE, Quinn RA, Brown JL, Brown SP.
 **_DOI_**: [` `](https://doi.org/ )
 {{< /publication >}}
 
-{{< publication doi=" " >}}
-<span style="font-size:17px">**A multi-cohort GWAS of microbiome composition across Norway and Sweden identifies multiple new loci shaping gut microbiota composition.**</span><br>
-Ohlsson C, Quester J, Dekkers KF, Coward E, Baldanzi G, Moksnes MR, <u>Volpiano CG</u>, Pertiwi K, Grahnemo L, Lundmark P, Nethander M, Hammar U, Svensson J, Kambur O, Varotsis G, Niiranen T, Knight R, Salomaa V, <u>Méric G</u>, Kennedy B, Sayols-Baixeras S, Melander O, Engström G, Larsson SC, Smith JG, Ärnlöv J, Havulinna AS, Michaëlsson K, Hveem K, Orho-Melander M, Fall T. <br>
-<span style="background-color: lightyellow;">**Nature Genetics**</span>, (accepted). 
-**_DOI_**: [` `](https://doi.org/ )
-{{< /publication >}}
-
 {{< publication doi="10.64898/2026.07.03.26357002" >}}
 <span style="font-size:17px">**Gut microbiome signatures associated with self-reported allergic symptoms among Finnish adults.**</span><br>
 Lindgren H, Vartianen V, Muluh G, Bayal N, Pärnänen K, <u>Méric G</u>, Jousilahti P, Ruuskanen M, Knight R, Niiranen T, Havulinna AS, Salomaa V, Erawikantari PP, Lahti L. <br>
