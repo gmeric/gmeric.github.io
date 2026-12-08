@@ -11,6 +11,21 @@ An asterisk denotes joint authorship in the list below. The list includes some <
 
 # 2026
 
+{{< publication doi="10.64898/2026.05.20.726687" >}}
+<span style="font-size:17px">**Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life.**</span><br>
+<u>Volpiano CG</u>, Judd LM, Harshegyi-Hand T, Wick R, Sly PD, Holt PG, Kusel M, Strickland DH, Inouye M, Holt K, <u>Méric G</u>.<br>
+<span style="background-color: lightyellow;">**Microbiome**</span>, (accepted). 
+**_DOI_**: [`10.64898/2026.05.20.726687`](10.64898/2026.05.20.726687)<br>
+**_Additional content_**: [bioRxiv preprint](https://doi.org/10.64898/2026.05.20.726687)
+{{< /publication >}}
+
+{{< publication doi="10.1099/mic.0.001810" >}}
+<span style="font-size:17px">**Ecology and microbiomes: better together.**</span><br>
+Duncan KR, Lewin G, <u>Méric G</u>, Parkinson JE, Quinn RA, Brown JL, Brown SP. <br>
+<span style="background-color: lightyellow;">**Microbiology**</span>, 8 December 2026.
+**_DOI_**: [`10.1099/mic.0.001810`](https://doi.org/10.1099/mic.0.001810)
+{{< /publication >}}
+
 {{< publication doi="10.64898/2026.11.12.26367976" >}}
 <span style="font-size:17px">**The gut microbiome and incident atherosclerotic cardiovascular events: Prospective analyses in three Swedish cohorts.**</span><br>
 Pertiwi K, Hammar U, Dekkers K, Coward E, Kambur O, Baldanzi G, Delgado-Velandia M, Sayols-Baixeras S, Yuan S, Persson P, Gabrielsson D, Miari M, <u>Volpiano CG</u>, <u>Meric G</u>, Jönsson D, Engström G, Smith JG, Michaëlsson K, Melander O, Ärnlöv J, Knight R, Hofmann R, Niiranen TJ, Havulinna AS, Salomaa V, Hveem K, Ohlsson C, Orho-Melander M, Larsson SC, Fall T.<br>
@@ -30,21 +45,6 @@ Wolford BN, Larsson SC, Nethander M, Lawenius L, Pertiwi K, Kambur O, Coward E, 
 Kambur O, Grahnemo L, Nethander M, Pertiwi K, Dekkers KF, Smith JG, Engström G, Ärnlöv J, Orho-Melander M, Kullberg RFJ, Haak BW, Galenkamp H, van den Born B-J, Nieuwdorp M, Koponen K, <u>Méric G</u>, Knight R, Niiranen T, Hveem K, Fall T, Larsson SC, Ohlsson C, Salomaa V, Havulinna AS.<br>
 <span style="background-color: lightsteelblue;">**medRxiv**</span>, 12 November 2026. 
 **_DOI_**: [`10.64898/2026.11.10.26367787`](https://doi.org/10.64898/2026.11.10.26367787)
-{{< /publication >}}
-
-{{< publication doi="10.64898/2026.05.20.726687" >}}
-<span style="font-size:17px">**Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life.**</span><br>
-<u>Volpiano CG</u>, Judd LM, Harshegyi-Hand T, Wick R, Sly PD, Holt PG, Kusel M, Strickland DH, Inouye M, Holt K, <u>Méric G</u>.<br>
-<span style="background-color: lightyellow;">**Microbiome**</span>, (accepted). 
-**_DOI_**: [`10.64898/2026.05.20.726687`](10.64898/2026.05.20.726687)<br>
-**_Additional content_**: [bioRxiv preprint](https://doi.org/10.64898/2026.05.20.726687)
-{{< /publication >}}
-
-{{< publication doi=" " >}}
-<span style="font-size:17px">**Ecology and microbiomes: better together.**</span><br>
-Duncan KR, Lewin G, <u>Méric G</u>, Parkinson JE, Quinn RA, Brown JL, Brown SP. <br>
-<span style="background-color: lightyellow;">**Microbiology**</span>, (accepted). 
-**_DOI_**: [` `](https://doi.org/ )
 {{< /publication >}}
 
 {{< publication doi="10.64898/2026.07.03.26357002" >}}
