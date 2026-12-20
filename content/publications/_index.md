@@ -14,7 +14,7 @@ An asterisk denotes joint authorship in the list below. The list includes some <
 {{< publication doi="10.1186/s40168-026-02603-6" >}}
 <span style="font-size:17px">**Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life.**</span><br>
 <u>Volpiano CG</u>, Judd LM, Harshegyi-Hand T, Wick R, Sly PD, Holt PG, Kusel M, Strickland DH, Inouye M, Holt K, <u>Méric G</u>.<br>
-<span style="background-color: lightyellow;">**Microbiome**</span>, 19 December 2026.
+<span style="background-color: lightyellow;">**Microbiome**</span>, 19 December 2026.<br>
 **_DOI_**: [`10.1186/s40168-026-02603-6`](https://doi.org/10.1186/s40168-026-02603-6)<br>
 **_Additional content_**: [bioRxiv preprint](https://doi.org/10.64898/2026.05.20.726687)
 {{< /publication >}}
