@@ -22,49 +22,49 @@ An asterisk denotes joint authorship in the list below. The list includes some <
 {{< publication doi="10.1099/mic.0.001810" >}}
 <span style="font-size:17px">**Ecology and microbiomes: better together.**</span><br>
 Duncan KR, Lewin G, <u>Méric G</u>, Parkinson JE, Quinn RA, Brown JL, Brown SP. <br>
-<span style="background-color: lightyellow;">**Microbiology**</span>, 8 December 2026.
+<span style="background-color: lightyellow;">**Microbiology**</span>, 8 December 2026.<br>
 **_DOI_**: [`10.1099/mic.0.001810`](https://doi.org/10.1099/mic.0.001810)
 {{< /publication >}}
 
 {{< publication doi="10.64898/2026.11.12.26367976" >}}
 <span style="font-size:17px">**The gut microbiome and incident atherosclerotic cardiovascular events: Prospective analyses in three Swedish cohorts.**</span><br>
 Pertiwi K, Hammar U, Dekkers K, Coward E, Kambur O, Baldanzi G, Delgado-Velandia M, Sayols-Baixeras S, Yuan S, Persson P, Gabrielsson D, Miari M, <u>Volpiano CG</u>, <u>Meric G</u>, Jönsson D, Engström G, Smith JG, Michaëlsson K, Melander O, Ärnlöv J, Knight R, Hofmann R, Niiranen TJ, Havulinna AS, Salomaa V, Hveem K, Ohlsson C, Orho-Melander M, Larsson SC, Fall T.<br>
-<span style="background-color: lightsteelblue;">**medRxiv**</span>, 16 November 2026. 
+<span style="background-color: lightsteelblue;">**medRxiv**</span>, 16 November 2026. <br>
 **_DOI_**: [`10.64898/2026.11.12.26367976`](https://doi.org/10.64898/2026.11.12.26367976)
 {{< /publication >}}
 
 {{< publication doi="10.64898/2026.11.12.26367973" >}}
 <span style="font-size:17px">**Gut microbiome associations with incident cardiovascular disease in Nordic populations.**</span><br>
 Wolford BN, Larsson SC, Nethander M, Lawenius L, Pertiwi K, Kambur O, Coward E, Gynnild MN, Giskeødegård GF, Åsvold BO, Grahnemo L, Erkorkmaz BA, Engström G, Smith JG, Salomaa V, Dekkers K, Ärnlöv J, Havulinna A, <u>Volpiano CG</u>, <u>Méric G</u>, Niiranen T, Orho-Melander M, Fall T, Ohlsson C, Hveem K.<br>
-<span style="background-color: lightsteelblue;">**medRxiv**</span>, 16 November 2026. 
+<span style="background-color: lightsteelblue;">**medRxiv**</span>, 16 November 2026. <br>
 **_DOI_**: [`10.64898/2026.11.12.26367973`](https://doi.org/10.64898/2026.11.12.26367973)
 {{< /publication >}}
 
 {{< publication doi="10.64898/2026.11.10.26367787 " >}}
 <span style="font-size:17px">**Gut microbiome and incidence of major adverse cardiovascular events in the general population: a prospective study in five European cohorts.**</span><br>
 Kambur O, Grahnemo L, Nethander M, Pertiwi K, Dekkers KF, Smith JG, Engström G, Ärnlöv J, Orho-Melander M, Kullberg RFJ, Haak BW, Galenkamp H, van den Born B-J, Nieuwdorp M, Koponen K, <u>Méric G</u>, Knight R, Niiranen T, Hveem K, Fall T, Larsson SC, Ohlsson C, Salomaa V, Havulinna AS.<br>
-<span style="background-color: lightsteelblue;">**medRxiv**</span>, 12 November 2026. 
+<span style="background-color: lightsteelblue;">**medRxiv**</span>, 12 November 2026. <br>
 **_DOI_**: [`10.64898/2026.11.10.26367787`](https://doi.org/10.64898/2026.11.10.26367787)
 {{< /publication >}}
 
 {{< publication doi="10.64898/2026.07.03.26357002" >}}
 <span style="font-size:17px">**Gut microbiome signatures associated with self-reported allergic symptoms among Finnish adults.**</span><br>
 Lindgren H, Vartianen V, Muluh G, Bayal N, Pärnänen K, <u>Méric G</u>, Jousilahti P, Ruuskanen M, Knight R, Niiranen T, Havulinna AS, Salomaa V, Erawikantari PP, Lahti L. <br>
-<span style="background-color: lightsteelblue;">**medRxiv**</span>, 4 July 2026. 
+<span style="background-color: lightsteelblue;">**medRxiv**</span>, 4 July 2026. <br>
 **_DOI_**: [`10.64898/2026.07.03.26357002`](https://doi.org/10.64898/2026.07.03.26357002)
 {{< /publication >}}
 
 {{< publication doi="10.1007/s10552-026-02144-1" >}}
 <span style="font-size:17px">**Interplay between colorectal cancer-related lifestyles and the gut microbiome: an exploratory analysis of metagenomic data.**</span><br>
 Tammi R, Maukonen M, Kaartinen NE, Koponen K, Niiranen T, <u>Méric G</u>, Albanes D, Eriksson JG, Jousilahti P, Koskinen S, Pajari AM, Knight R, Havulinna AS, Salomaa V, Männistö S.<br>
-<span style="background-color: lightyellow;">**Cancer Causes & Control**</span>, 11 March 2026.  
+<span style="background-color: lightyellow;">**Cancer Causes & Control**</span>, 11 March 2026.  <br>
 **_DOI_**: [`10.1007/s10552-026-02144-1`](https://doi.org/10.1007/s10552-026-02144-1)
 {{< /publication >}}
 
 {{< publication doi="10.1038/s41591-026-04284-y" >}}
 <span style="font-size:17px">**Antibiotic use and gut microbiome composition links from individual-level prescription data of 14,979 individuals.**</span><br>
 Baldanzi G, Larsson A, Sayols-Baixeras S, Dekkers KF, Hammar U, Nguyen D, Graells T, Ahmad S, <u>Volpiano CG</u>, <u>Méric G</u>, Järhult JD, Tängdén T, Ludvigsson JF, Lind L, Sundström J, Michaëlsson K, Ärnlöv J, Kennedy B, Orho-Melander M, Fall T.  
-<span style="background-color: lightyellow;">**Nature Medicine**</span>, 11 March 2026.  
+<span style="background-color: lightyellow;">**Nature Medicine**</span>, 11 March 2026.  <br>
 **_DOI_**: [`10.1038/s41591-026-04284-y`](https://doi.org/10.1038/s41591-026-04284-y)<br>
 **_Additional content_**: [press release UU](https://www.uu.se/en/news/2026/2026-03-11-antibiotics-can-affect-the-gut-microbiome-for-several-years), [press coverage 1](https://www.scientificamerican.com/article/a-single-course-of-antibiotics-may-reshape-the-gut-microbiome-for-years/), [2](https://www.mundoamerica.com/entertainment/2026/03/11/69b15dd8e85eceb8548b4595.html), [3](https://www.eurekalert.org/news-releases/1119005), [4](https://www.yahoo.com/news/articles/stomach-churning-antibiotics-disrupt-gut-092922034.html?guccounter=1), [5 (French)](https://sante.lefigaro.fr/medecine/surprenant-et-assez-inquietant-les-antibiotiques-peuvent-affecter-le-microbiote-pendant-plusieurs-annees-20260311), [6 (Portuguese)](https://observador.pt/2026/03/11/antibioticos-podem-alterar-o-microbioma-intestinal-durante-ate-oito-anos-revela-estudo-da-universidade-de-uppsala/), [7 (Spanish)](https://www.elmundo.es/ciencia-y-salud/salud/2026/03/11/69b14bcee4d4d8e83c8b4585.html), [8 (Greek)](https://www.tanea.gr/2026/03/11/science-technology/health/meleti-ta-antiviotika-zoun-kai-droun-sto-mikrovioma-tou-enterou-eos-kai-8-xronia-meta-ti-lipsi-tous/), [9 (French)](https://www.santemagazine.fr/actualites/actualites-traitement/huit-ans-cest-le-temps-que-peut-mettre-les-traces-dantibiotiques-dans-votre-organisme-a-disparaitre-1149215), [10 (German)](https://www.aponet.de/artikel/wie-antibiotika-das-mikrobiom-veraendern-effekte-noch-nach-jahren-messbar-32878), [11 (Dutch)](https://scientias.nl/antibiotica-laten-jarenlang-sporen-na-in-je-darmmicrobioom/), [12](https://www.azolifesciences.com/news/20260313/Certain-Antibiotics-Leave-Lasting-Footprints-on-Human-Gut-Microbiome.aspx), [13](https://www.thehindu.com/sci-tech/health/antibiotics-can-leave-a-long-term-footprint-on-our-gut-microbiome-study/article70738239.ece), [14](https://www.cidrap.umn.edu/antimicrobial-stewardship/antibiotic-use-linked-persistent-gut-microbiome-changes), [15 (German)](https://www.stuttgarter-zeitung.de/inhalt.veraenderungen-der-darmflora-antibiotika-wirken-noch-jahre-nach.133ec09c-3143-4b6d-a7ea-45b1b2ff00aa.html), [16](https://www.smithsonianmag.com/smart-news/some-antibiotic-drugs-can-alter-your-gut-microbiome-for-up-to-eight-years-new-reserach-suggests-180988351/), [17 (French)](https://www.science-et-vie.com/corps-et-sante/certains-antibiotiques-peuvent-impacter-le-microbiote-pendant-8-ans-apres-leur-prise-231384.html), [18 (Spanish)](https://www.lavanguardia.com/magazine/bienestar/20260501/11525397/nuevo-estudio-antibioticos-alterar-nuestra-microbiota-anos-epm.html), [19 (Spanish)](https://theconversation.com/nuevo-estudio-los-antibioticos-pueden-alterar-nuestra-microbiota-durante-anos-281356)
 {{< /publication >}}
@@ -72,14 +72,14 @@ Baldanzi G, Larsson A, Sayols-Baixeras S, Dekkers KF, Hammar U, Nguyen D, Graell
 {{< publication doi="10.64898/2026.02.15.26345196 " >}}
 <span style="font-size:17px">**Gut microbiome and risk of dementia – a prospective, population-based study.**</span><br>
 Tynkkynen J*, Kambur O*, Niiranen T, Lahti L, Ruuskanen MO, McDonald D, Jousilahti P, <u>Volpiano CG</u>, <u>Méric G</u>, Inouye M, Liu Y, Khatib L, Patel L, Salomaa V, Knight R, Havulinna A. <br>
-<span style="background-color: lightsteelblue;">**medRxiv**</span>, 22 February 2026.  
+<span style="background-color: lightsteelblue;">**medRxiv**</span>, 22 February 2026.  <br>
 **_DOI_**: [`10.64898/2026.02.15.26345196 `](https://doi.org/10.64898/2026.02.15.26345196)
 {{< /publication >}}
 
 {{< publication doi="10.1038/s41588-026-02512-2" >}}
 <span style="font-size:17px">**Genome-wide association analyses highlight the role of the intestinal molecular environment in human gut microbiota variation.**</span><br>
 Dekkers KF*, Pertiwi K*, Baldanzi G*, Lundmark P, Hammar U, Moksnes MR, Coward E, Nethander M, Salih GA, Miari A, Nguyen D, Sayols-Baixeras S, Eklund AC, Holm JB, Nielsen HB, <u>Volpiano CG</u>, <u>Méric G</u>, Thangam M, Hakaste L, Tuomi T, Ahlqvist E, Smith CA, Allen M, Reimann F, Gribble FM, Ohlsson C, Hveem K, Melander O, Nilsson PM, Engström G, Smith JG, Michaëlsson K, Ärnlöv J, Orho-Melander M, Fall T.<br>
-<span style="background-color: lightyellow;">**Nature Genetics**</span>, 13 February 2026.  
+<span style="background-color: lightyellow;">**Nature Genetics**</span>, 13 February 2026.  <br>
 **_DOI_**: [`10.1038/s41588-026-02512-2`](https://doi.org/10.1038/s41588-026-02512-2)
 {{< /publication >}}
 
@@ -90,7 +90,7 @@ Dekkers KF*, Pertiwi K*, Baldanzi G*, Lundmark P, Hammar U, Moksnes MR, Coward E
 {{< publication doi="10.1161/hypertensionaha.125.25358" >}}
 <span style="font-size:17px">**Value of multiomics over clinical risk factors in hypertension prediction.**</span><br>
 Vuoria M*, Ruuskanen M*, Jousilahti P, Salomaa V, Yaoa L, Vaurac F, Havulinna A, Liu Y, <u>Méric G</u>, Inouye M, Knight R, Lahti L, Niiranen T.<br>
-<span style="background-color: lightyellow;">**Hypertension**</span>, 11 December 2025.  
+<span style="background-color: lightyellow;">**Hypertension**</span>, 11 December 2025.  <br>
 **_DOI_**: [`10.1161/hypertensionaha.125.25358`](https://doi.org/10.1161/hypertensionaha.125.25358)
 {{< /publication >}}
 
